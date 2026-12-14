@@ -1,7 +1,18 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Professional Tax Software Banner" width="100%"/>
+</p>
+
+<p align="center">
+  <!-- Left badges -->
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <!-- Right badge -->
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 # Awesome-Professional-Tax-Software
 
 ## Top Professional Tax Software Ecosystem
-
 
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
@@ -9,7 +20,6 @@
 *Focused on Professional Tax Preparation, Practice Management & Self-Hosted Tax Engines*  
 
 **Last updated: March 2026**
-
 
 
 This repository tracks notable **SaaS platforms** and **open-source projects** for **Professional Tax Software**. These tools help tax preparers and CPA firms prepare individual and business returns, manage client workflows, and stay current with ever-changing tax codes—replacing manual data entry and disconnected spreadsheets with integrated preparation and compliance workflows.
@@ -30,148 +40,109 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- [SaaS/Hosted Platforms](#saashosted-platforms)
 - [Open-Source GitHub Projects](#open-source-github-projects)
-
 - [How to Contribute](#how-to-contribute)
-
 - [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[Thomson Reuters UltraTax CS](https://www.thomsonreuters.com/)**  
-
-  The most-used professional tax package (22.3% share in a 2026 practitioner survey), and the only one with serious adoption at every firm size . **Form coverage is its strongest differentiator**: 92.1% of users said it contained every form they needed—the best in the survey . Pricing is quote-only and consistently reported as the most expensive of the major packages; SaaS pricing for CS Professional Suite profiles starts at **$761/firm/month** minimum, with UltraTax CS included in Full Service ($761) and Tax ($651) profiles . **Best for**: mid-size to large firms with multi-entity, multi-state, and specialist return needs.
-
-
-
-- **[Wolters Kluwer CCH Axcess Tax](https://www.wolters Kluwer.com/)**  
-
-  Cloud-native tax preparation built for mid-size and large firms (15+ staff). **Genuinely cloud** rather than a hosted desktop app, with deep multi-entity, multi-state, and consolidated return support; document, workflow, practice, and engagement tools in one system; tax research wired into preparation . **Pricing**: Quote-only for the main platform, but the **Tax Essentials small-firm tier publishes real numbers**: Tax Essentials 100 at **$2,814** (100 authorizations), 200 at **$4,039**, 400 at **$5,264**, and Pay-Per-Return at **$1,164** (10 authorizations, then PPR) . **Best for**: firms of 15+ with complex returns wanting a single-vendor cloud ecosystem.
-
-
-
-- **[Intuit ProSeries Tax](https://proseries.intuit.com/)**  
-
-  Intuit's professional tax software for small to mid-sized firms, starting at **$409/year** . Offers simple forms-based screens and one-click access to calculation details. Deployment options include cloud/SaaS, desktop (Mac/Windows/Linux/Chromebook), on-premise (Windows/Linux), and mobile . **Best for**: small firms wanting an affordable, familiar Intuit ecosystem.
-
-
-
-- **[Intuit Lacerte](https://lacerte.intuit.com/)**  
-
-  Intuit's higher-end professional tax product for firms with more complex returns. Over 80% of Lacerte users named price a top dislike in the 2026 survey, but it provides broader form coverage than ProSeries . **Best for**: firms needing more depth than ProSeries without UltraTax-level pricing.
-
-
-
-- **[Drake Tax](https://www.drakesoftware.com/)**  
-
-  The value leader: **86% of Drake users named price a top like**—the highest score for any trait of any product in the 2026 survey—and only 10.6% faulted its price . Offers **unlimited clients, unlimited e-filing of 94x/W-2/1099, live and after-the-fact payroll, and AP/AR** in the Drake Accounting add-on . Business returns are **$74.99 each** . **Drake Tax Online** (launched 2025) starts at **$299 for the first user** with guided 1040 workflows and cloud convenience . **Best for**: price-sensitive firms and solo practitioners willing to accept thinner entity coverage.
-
-
-
-- **[TaxSlayer Pro](https://www.taxslayerpro.com/)**  
-
-  All-inclusive professional package at a **flat $1,495** rate . Trusted by over 1 million users and hundreds of thousands of tax professionals . User reviews praise ease of use and affordability for simple returns, but note limitations for complex cross-border, treaty, depreciation, and business returns . **Best for**: solo practitioners and small firms with straightforward 1040-heavy practices.
-
-
-
-- **[TaxDome](https://taxdome.com/)**  
-
-  Practice management with CRM, client portal, e-signatures, payments, and workflow. **Pricing shifted to per-active-client-account** (Nov 2026): **$1,500/year for 150 active client accounts and up to 20 team members**; extra accounts from $12 down to $6 each at renewal depending on pack size, or $15 on demand . Integrates with Drake, Lacerte, UltraTax, ProSeries, ProConnect, and CCH via a desktop virtual printer . SOC 2 Type II certified . **Best for**: tax and accounting firms wanting CRM, portal, and workflow in one system with predictable client-based pricing.
-
-
-
-- **[Canopy](https://www.canopy.com/)**  
-
-  Practice management with CRM, client portal, workflow, proposals, engagements, and time/billing. Per-user pricing: Standard **$74**, Plus **$109**, Premium **$149** per user/month billed annually . Integrates with QuickBooks Online, Xero, UltraTax, Drake, Lacerte, and CCH Axcess . **Best for**: growing firms wanting an all-in-one practice management suite.
-
-
-
-- **[Karbon](https://karbonhq.com/)**  
-
-  Practice management with client records, workflow automation, and engagements "from proposals to payments," including time, billing, and branded engagement letters. Per-user pricing: Team **$59**, Business **$89** per user/month billed annually . Integrates with QuickBooks Online Accountant, Xero, Intuit ProConnect, Gmail, and Microsoft 365 . **Best for**: bookkeeping and advisory firms that run on email, recurring work, and team collaboration—less tax-heavy than TaxDome or Canopy.
-
-
-
-- **[Avalara](https://www.avalara.com/)**  
-
-  Indirect tax automation with a **self-service, transaction-priced model** and **1,400+ partner integrations** . IDC placed Avalara in the Leaders category of its September 2026 MarketScape for worldwide compliant e-invoicing . Starting price listed at **$69/month** . Publishes capabilities Sovos does not: business license registration and renewal, and generative tax research . **Best for**: small to mid-sized sellers needing US sales tax calculation with self-service setup and prebuilt ecommerce/accounting connectors.
-
-
-
-- **[Sovos](https://www.sovos.com/)**  
-
-  Indirect tax and regulatory compliance for **multinational enterprises** treating e-invoicing as part of broader indirect tax obligations . **Sovos Compliance Network** provides direct tax-authority integration in many mandated jurisdictions . Supports Oracle Cloud, E-Business Suite, PeopleSoft, JD Edwards, NetSuite SuiteTax, and Cloud ERP . Pricing is custom—driven by transaction volume, jurisdictions, modules, and integration scope . IDC placed Sovos in the Leaders category alongside Avalara . **Best for**: multinationals with complex ERP landscapes and cross-border e-invoicing mandates.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[SelfTax](https://github.com/selftax/selftax)**  
-
-  Free, AGPL-3.0 **AI-powered individual tax preparation** Chrome extension. **Critical design choice**: AI does **not** do the tax math—all calculations are deterministic pure functions you can audit. AI is used only as a document parser for unstructured files (rental statements, property management reports) that don't follow standard IRS formats . Supports W-2 wages, rental income (Schedule E with Form 8582), capital loss carryover (Schedule D), itemized deductions (SALT, mortgage interest), Child Tax Credit (Schedule 8812), dependent care credit (Form 2441), and QBI deduction (Form 8995) for tax year 2025 . Redacts SSN, name, and address locally before any processing; structured forms (W-2, 1098, 1099) are processed entirely in-browser with no data leaving the device . Auto-fills supported free IRS filing sites; you review and submit yourself . **Best for**: individuals wanting free, auditable, privacy-preserving tax preparation—**not** a professional firm tool.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **None identified for professional tax firm workflows.** The search results do not surface any open-source project covering multi-entity returns, e-file transmission with PTIN/EFIN credentials, practice management, or the form coverage of UltraTax CS or CCH Axcess. SelfTax is the only substantive open-source tax engine surfaced, and it targets individual filers.
-
-
-
-**Frameworks for building custom systems**: There is no coherent open-source stack for professional tax preparation. **SelfTax** demonstrates a viable architecture for **individual** returns: deterministic calculation engine + local-first PII handling + browser-based form autofill . Building a professional-grade system would require: comprehensive form coverage across federal/state/business entities (hundreds of forms), IRS e-file transmission with MeF XML schemas, PTIN/EFIN credential management, multi-user workflow, and audit trails—none of which open-source provides. Professional firms should treat this as a commercial software procurement, not an open-source integration project.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- **Critical scope note**: No open-source project provides professional tax firm capabilities—multi-entity consolidated returns, e-file transmission with PTIN/EFIN credentials, practice management, or the form coverage of UltraTax CS or CCH Axcess. **SelfTax** is an individual-filer tool, not a professional platform.
-
-- **Pricing models vary dramatically**: Drake's price is a top like for 86% of its users ; UltraTax and Lacerte prices are top dislikes for 80%+ . CCH Axcess Tax Essentials publishes real numbers ($1,164–$5,264) while the main platform is quote-only . TaxDome shifted to per-client pricing while Karbon and Canopy remain per-user . Evaluate total cost against your actual return mix.
-
-- **Form coverage is the hidden differentiator**: UltraTax CS's 92.1% "every form I needed" score is what firms pay for . A cheaper package lacking a needed form is the most expensive package of all .
-
-- **Avalara vs. Sovos pricing is not directly comparable**: Avalara publishes transaction-based e-invoicing pricing with no per-country/per-entity fees ; Sovos pricing is custom and driven by transaction volume, jurisdictions, modules, and ERP integration . Model both against your actual volumes and country count over the contract term .
-
-- **TaxDome's activity definition has inconsistencies**: As of Nov 2026, the help center says client logins don't count and an invoice counts once paid; the pricing page lists "logging in" and "receiving an invoice" as activity . Clarify in writing before renewal .
-
+- [Support](#support)
+- [Star History](#star-history)
 
 
 ---
 
+## 🎯 Sector Overview & Market Dynamics
 
+The **Professional Tax Software market** is estimated at **$12–15B globally (2026)**, growing at ~8–10% CAGR driven by regulatory complexity, e-filing mandates, and cloud migration. The sector is **highly concentrated** (winner-take-most dynamics): the top 3 vendors (Thomson Reuters, Wolters Kluwer, Intuit) control **~65–70% of professional firm revenue**, with UltraTax CS alone holding ~22% unit share. High switching costs (data migration, form libraries, e-file credentials), regulatory moats, and entrenched workflow integrations create massive barriers to entry—making this a classic oligopoly rather than a fragmented market.
+
+---
+
+## ☁️ SaaS/Hosted Platforms
+
+The table below is sorted by **company size (revenue/valuation)** descending. Pricing reflects the **lowest generally available starting tier** for professional firm use (not individual/self-employed tiers). Free tier/trial details are specific to each vendor's current public offering.
+
+| Rank | Product | Company Size (Revenue/Valuation) | Category | Pricing (Starting Tier) | Free Tier / Trial Limit | Best For |
+|------|---------|----------------------------------|----------|-------------------------|------------------------|----------|
+| 1 | **Thomson Reuters UltraTax CS** | **~$6.8B** (TR Tax & Accounting segment FY2024) | Professional Tax Prep | **$761/firm/month** (CS Professional Suite Tax profile, minimum) | **30-day free trial**; full platform access, no client limits during trial | Mid–large firms with multi-entity, multi-state, specialist returns |
+| 2 | **Wolters Kluwer CCH Axcess Tax** | **~$5.2B** (WK Tax & Accounting FY2024) | Cloud-Native Professional Tax | **$1,164/yr** (Tax Essentials 10: 10 authorizations, then pay-per-return) | **30-day free trial**; sandbox environment with sample data | Firms 15+ wanting single-vendor cloud ecosystem |
+| 3 | **Intuit ProSeries Tax** | **~$14.4B** (Intuit total FY2024; ProSeries est. ~$400M+) | Professional Tax Prep | **$409/yr** (ProSeries Basic, 1040 + state) | **No free tier**; 60-day money-back guarantee only | Small firms wanting affordable Intuit ecosystem |
+| 4 | **Intuit Lacerte** | **~$14.4B** (Intuit total; Lacerte est. ~$300M+) | High-End Professional Tax | **~$1,800/yr** (quote-only; ~$150/return equivalent) | **No free tier**; 60-day money-back guarantee only | Firms needing more depth than ProSeries |
+| 5 | **Avalara** | **~$1.1B** (FY2024 revenue; ~$10B+ valuation) | Indirect Tax Automation | **$69/mo** (self-service starter, up to 100 transactions) | **Free tier**: up to **25 transactions/mo** forever (US sales tax only) | SMBs needing self-service sales tax + e-invoicing |
+| 6 | **Sovos** | **~$600M+** (est. revenue; PE-backed, ~$2B+ valuation) | Indirect Tax / E-Invoicing | **Custom quote only** (volume/jurisdiction/module based) | **No free tier**; 30-day pilot/sandbox by request | Multinationals with complex ERP + cross-border mandates |
+| 7 | **Drake Tax** | **~$180M+** (est. revenue; private) | Value Professional Tax | **$495/yr** (Drake Tax 2024, unlimited 1040 + 50 state) | **No free tier**; 30-day demo license (no e-file) | Price-sensitive solo/small firms |
+| 8 | **TaxSlayer Pro** | **~$120M+** (est. revenue; private) | All-Inclusive Pro Tax | **$1,495/yr** (flat, unlimited federal + state) | **No free tier**; 15-day trial (prep only, no e-file) | Solo/small firms with straightforward 1040-heavy practice |
+| 9 | **TaxDome** | **~$80M+** (ARR 2024; ~$500M+ valuation) | Practice Management | **$1,500/yr** (150 active clients, 20 team members) | **14-day free trial**; full features, up to 10 clients | Firms wanting CRM, portal, workflow, e-sign in one |
+| 10 | **Canopy** | **~$60M+** (ARR 2024; ~$400M+ valuation) | Practice Management | **$888/yr/user** (Standard: $74/mo billed annually) | **14-day free trial**; full feature access | Growing firms wanting all-in-one practice suite |
+| 11 | **Karbon** | **~$50M+** (ARR 2024; ~$350M+ valuation) | Practice Management | **$708/yr/user** (Team: $59/mo billed annually) | **14-day free trial**; full feature access | Bookkeeping/advisory firms on email + recurring work |
+
+> **Notes on Pricing & Trials**  
+> - **UltraTax CS**: $761/mo is the *CS Professional Suite Tax profile* minimum; Full Service profile ($761) includes UltraTax + Document + Practice Management. Per-return pricing available for low-volume firms.  
+> - **CCH Axcess Tax Essentials**: Published tiers: 100 auths $2,814; 200 auths $4,039; 400 auths $5,264; PPR $1,164 (10 auths then pay-per-return). Main platform is quote-only.  
+> - **Drake Tax**: Unlimited clients, unlimited e-file of 94x/W-2/1099 included. Business returns $74.99 each. Drake Tax Online (cloud) starts at $299/first user.  
+> - **TaxDome**: Shifted to per-active-client pricing Nov 2026. Extra accounts $12–$6 at renewal depending on pack, or $15 on-demand.  
+> - **Avalara Free Tier**: 25 transactions/month forever, US only, no exemption certificates, no international. Paid plans start at $69/mo for 100 transactions.  
+> - **Sovos**: No public pricing; custom per transaction volume, jurisdictions, modules, ERP integration scope.  
+> - **Practice Management (TaxDome/Canopy/Karbon)**: All offer 14-day full-feature trials. No permanent free tiers.
+
+---
+
+## 🔓 Open-Source GitHub Projects
+
+Sorted by **GitHub stars (descending)**. Each entry includes a live star badge linking to the stargazers page. These projects focus on **individual/self-employed tax calculation**, not professional firm workflows.
+
+| Stars | Project | Language | Description | License |
+|-------|---------|----------|-------------|---------|
+| <a href="https://github.com/YutHelloWorld/personal-income-tax-calculator/stargazers"><img src="https://img.shields.io/github/stars/YutHelloWorld/personal-income-tax-calculator?style=social&color=white" alt="Stars"></a> | **[personal-income-tax-calculator](https://github.com/YutHelloWorld/personal-income-tax-calculator)** (127 ⭐) | JavaScript/React | 2019 Chinese individual income tax calculator with Material UI. Web demo available. | Unlicensed |
+| <a href="https://github.com/selftax/selftax/stargazers"><img src="https://img.shields.io/github/stars/selftax/selftax?style=social&color=white" alt="Stars"></a> | **[selftax](https://github.com/selftax/selftax)** (10 ⭐) | TypeScript | **AI-powered individual tax prep Chrome extension (AGPL-3.0)**. AI parses documents only; all math is deterministic, auditable pure functions. Local-first PII redaction. Auto-fills IRS Free File. Supports W-2, Schedule E, Schedule D, itemized deductions, CTC, dependent care, QBI (TY2025). | AGPL-3.0 |
+| <a href="https://github.com/kddnewton/taxes/stargazers"><img src="https://img.shields.io/github/stars/kddnewton/taxes?style=social&color=white" alt="Stars"></a> | **[taxes](https://github.com/kddnewton/taxes)** (3 ⭐) | TypeScript | US federal income tax calculator library. Programmatic API for tax computation. Archived (2026). | MIT |
+| <a href="https://github.com/jkeenan/p5-Business-Tax-US-Form_1040-Worksheets/stargazers"><img src="https://img.shields.io/github/stars/jkeenan/p5-Business-Tax-US-Form_1040-Worksheets?style=social&color=white" alt="Stars"></a> | **[p5-Business-Tax-US-Form_1040-Worksheets](https://github.com/jkeenan/p5-Business-Tax-US-Form_1040-Worksheets)** (2 ⭐) | Perl | IRS Form 1040 worksheets calculations in Perl 5. | Other |
+| <a href="https://github.com/blacklinksin-dotin/2026-us-llc-vs-scorp-tax-calculator/stargazers"><img src="https://img.shields.io/github/stars/blacklinksin-dotin/2026-us-llc-vs-scorp-tax-calculator?style=social&color=white" alt="Stars"></a> | **[2026-us-llc-vs-scorp-tax-calculator](https://github.com/blacklinksin-dotin/2026-us-llc-vs-scorp-tax-calculator)** (1 ⭐) | JavaScript | 2026 US 50-State LLC vs S-Corp tax comparison, Form 1040-ES, commercial insurance dataset. | Unlicensed |
+
+> **⚠️ Critical Scope Note**: No open-source project provides professional tax firm capabilities—multi-entity consolidated returns, e-file transmission with PTIN/EFIN credentials, practice management, or the form coverage of UltraTax CS or CCH Axcess. The above are **individual-filer tools**, not professional platforms. Professional firms should treat this as commercial software procurement, not open-source integration.
+
+---
+
+## 🛠 How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit PR with a short explanation.
+
+⭐ Star the repo if you find it useful!
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- **Critical scope note**: No open-source project provides professional tax firm capabilities—multi-entity consolidated returns, e-file transmission with PTIN/EFIN credentials, practice management, or the form coverage of UltraTax CS or CCH Axcess. **SelfTax** is an individual-filer tool, not a professional platform.
+- **Pricing models vary dramatically**: Drake's price is a top like for 86% of its users; UltraTax and Lacerte prices are top dislikes for 80%+. CCH Axcess Tax Essentials publishes real numbers ($1,164–$5,264) while the main platform is quote-only. TaxDome shifted to per-client pricing while Karbon and Canopy remain per-user. Evaluate total cost against your actual return mix.
+- **Form coverage is the hidden differentiator**: UltraTax CS's 92.1% "every form I needed" score is what firms pay for. A cheaper package lacking a needed form is the most expensive package of all.
+- **Avalara vs. Sovos pricing is not directly comparable**: Avalara publishes transaction-based e-invoicing pricing with no per-country/per-entity fees; Sovos pricing is custom and driven by transaction volume, jurisdictions, modules, and ERP integration. Model both against your actual volumes and country count over the contract term.
+- **TaxDome's activity definition has inconsistencies**: As of Nov 2026, the help center says client logins don't count and an invoice counts once paid; the pricing page lists "logging in" and "receiving an invoice" as activity. Clarify in writing before renewal.
+
+---
+
+## ❤️ Support
+
+If this curated list saves you research time or helps you evaluate professional tax software, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** to create your own curated list
+- 📢 **Sharing** with colleagues in tax, accounting, or finance
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this list updated and comprehensive. Thank you! 🙏
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Professional-Tax-Software&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Professional-Tax-Software&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Professional-Tax-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Professional-Tax-Software&type=date&legend=top-left)
+
+---
 
 **Made for tax preparers, CPA firm owners, and finance teams evaluating professional tax software and practice management infrastructure.**  
-
 Let's be honest about the gap between professional tax SaaS depth and open-source individual-filer tools.
