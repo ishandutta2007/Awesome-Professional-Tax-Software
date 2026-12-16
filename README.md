@@ -88,9 +88,9 @@ The table below is sorted by **company size (revenue/valuation)** descending. Pr
 
 ## 🔓 Open-Source GitHub Projects
 
-Sorted by **GitHub stars (descending)**. Each entry includes a live star badge linking to the stargazers page. These projects focus on **individual/self-employed tax calculation**, not professional firm workflows.
+Sorted by **GitHub_Stars (descending)**. Each entry includes a live Stars_Badge linking to the stargazers page. These projects focus on **individual/self-employed tax calculation**, not professional firm workflows.
 
-| Stars | Project | Language | Description | License |
+| GitHub_Stars | Project | Language | Description | License |
 |-------|---------|----------|-------------|---------|
 | <a href="https://github.com/YutHelloWorld/personal-income-tax-calculator/stargazers"><img src="https://img.shields.io/github/stars/YutHelloWorld/personal-income-tax-calculator?style=social&color=white" alt="Stars"></a> | **[personal-income-tax-calculator](https://github.com/YutHelloWorld/personal-income-tax-calculator)** (127 ⭐) | JavaScript/React | 2019 Chinese individual income tax calculator with Material UI. Web demo available. | Unlicensed |
 | <a href="https://github.com/selftax/selftax/stargazers"><img src="https://img.shields.io/github/stars/selftax/selftax?style=social&color=white" alt="Stars"></a> | **[selftax](https://github.com/selftax/selftax)** (10 ⭐) | TypeScript | **AI-powered individual tax prep Chrome extension (AGPL-3.0)**. AI parses documents only; all math is deterministic, auditable pure functions. Local-first PII redaction. Auto-fills IRS Free File. Supports W-2, Schedule E, Schedule D, itemized deductions, CTC, dependent care, QBI (TY2025). | AGPL-3.0 |
